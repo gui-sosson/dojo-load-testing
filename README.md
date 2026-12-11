@@ -62,9 +62,12 @@ Run the dojo scenario with:
 Exercises (the client asks: "how many customers can look at our
 products at the same time?"):
 
-1. **Write the scenario**: in `scripts/dojo-scenario.js`, write the
-   journey of a customer: look at the product list, wait 1 second,
-   open one product, wait 1 second.
+The journey of a customer (look at the product list, wait 1 second,
+open one product, wait 1 second) is already written in
+`scripts/dojo-scenario.js`: you only edit its `options`.
+
+1. **First load**: run the journey with 10 virtual users for 30
+   seconds, with 0% errors.
 2. **Ramp up test**: replace the options of the scenario with a ramp
    of 2 minutes and find the number of virtual users at which response
    time goes above 1 second.
